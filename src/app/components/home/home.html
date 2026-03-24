@@ -1,0 +1,56 @@
+<div class="hero-section container text-center py-5">
+  <div class="row align-items-center">
+    <div class="col-md-6 text-start text-light">
+      <h1 class="fw-bold text-warning">Find Your Perfect PG</h1>
+      <p class="text-light">Search PGs by city, price, and preferences.</p>
+      <div class="d-flex mt-4">
+        <!-- Bind city selection -->
+        <select class="form-select w-50 me-2" [(ngModel)]="selectedCity">
+          <option value="">Select City</option>
+          <option value="Delhi">Delhi</option>
+          <option value="Mumbai">Mumbai</option>
+          <option value="Bangalore">Bangalore</option>
+          <option value="Hyderabad">Hyderabad</option>
+        </select>
+        <!-- Trigger search function -->
+        <button class="btn btn-primary" (click)="searchPGs()">Search</button>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <img src="assets/student-house.png" alt="PG Illustration" class="img-fluid rounded shadow">
+    </div>
+  </div>
+</div>
+
+<div class="top-cities container text-center py-5">
+  <h2 class="fw-bold text-warning mb-4">Top Cities</h2>
+  <div class="row g-4">
+    <div class="col-md-3">
+      <div class="city-card shadow p-4" (click)="navigateToCity('Delhi')">
+        <img src="assets/delhi-icon.png" alt="Delhi" style="height:60px;">
+        <h5 class="mt-3 text-light">Delhi</h5>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="city-card shadow p-4" (click)="navigateToCity('Mumbai')">
+        <img src="assets/mumbai-icon.png" alt="Mumbai" style="height:60px;">
+        <h5 class="mt-3 text-light">Mumbai</h5>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="city-card shadow p-4" (click)="navigateToCity('Bangalore')">
+        <img src="assets/bangalore-icon.png" alt="Bangalore" style="height:60px;">
+        <h5 class="mt-3 text-light">Bangalore</h5>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="city-card shadow p-4" (click)="navigateToCity('Hyderabad')">
+        <img src="assets/hyderabad-icon.png" alt="Hyderabad" style="height:60px;">
+        <h5 class="mt-3 text-light">Hyderabad</h5>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+

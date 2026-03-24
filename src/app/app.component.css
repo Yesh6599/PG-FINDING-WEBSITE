@@ -1,0 +1,13 @@
+body {
+  background-color: #fe4212;
+  font-family: Arial, sans-serif;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.container {
+  margin-top: 30px;
+}

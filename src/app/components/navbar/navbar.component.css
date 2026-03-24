@@ -1,0 +1,39 @@
+/* Navbar container */
+.navbar {
+  background-color: rgba(15, 23, 42, 0.9); /* Matches gradient tone */
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #f1f5f9;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Brand/Logo */
+.navbar-brand {
+  color: #38bdf8;
+  font-size: 1.6rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* Navbar links */
+.navbar-nav a {
+  color: #f1f5f9;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: color 0.3s;
+  text-decoration: none;
+}
+
+.navbar-nav a:hover {
+  color: #38bdf8;
+}
+
+/* Active link highlight */
+.navbar-nav .active {
+  color: #38bdf8;
+  border-bottom: 2px solid #38bdf8;
+  padding-bottom: 3px;
+}
+

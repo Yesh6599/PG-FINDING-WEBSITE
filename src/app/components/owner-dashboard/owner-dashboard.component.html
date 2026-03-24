@@ -1,0 +1,41 @@
+<div class="owner-dashboard container mt-5">
+  <h2 class="mb-4">PG Owner Dashboard</h2>
+
+  <button class="btn btn-success mb-3" (click)="showForm = !showForm">
+    {{ showForm ? 'Cancel' : 'Add New PG' }}
+  </button>
+
+  <!-- Add PG Form -->
+  <div *ngIf="showForm" class="card p-3 mb-4">
+    <input type="text" placeholder="PG Name" class="form-control mb-2" [(ngModel)]="newPG.name">
+    <input type="text" placeholder="Address" class="form-control mb-2" [(ngModel)]="newPG.address">
+    <input type="text" placeholder="City" class="form-control mb-2" [(ngModel)]="newPG.city">
+    <input type="number" placeholder="Price" class="form-control mb-2" [(ngModel)]="newPG.price">
+    <select class="form-control mb-3" [(ngModel)]="newPG.type">
+      <option value="Boys">Boys</option>
+      <option value="Girls">Girls</option>
+    </select>
+    <button class="btn btn-primary w-100" (click)="addPG()">Save PG</button>
+  </div>
+
+  <!-- List of PGs -->
+  <div class="row g-4">
+    <div class="col-md-4" *ngFor="let pg of pgs">
+      <div class="card p-3 shadow-sm">
+        <h5>{{ pg.name }}</h5>
+        <p>{{ pg.city }} | ₹{{ pg.price }}</p>
+        <p>{{ pg.address }}</p>
+
+        <!-- Update Price Button -->
+        <button class="btn btn-warning mb-2" (click)="updatePrice(pg)">
+          Update Price
+        </button>
+
+        <!-- Delete Button -->
+        <button class="btn btn-danger" (click)="deletePG(pg.id)">
+          Delete
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

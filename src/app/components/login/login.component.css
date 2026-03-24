@@ -1,0 +1,32 @@
+.login-container {
+  min-height: 80vh;
+}
+
+.login-card {
+  max-width: 400px;
+  width: 100%;
+  border-radius: 8px;
+  background-color: #1e293b;
+  color: #fff;
+}
+
+.login-card h3 {
+  color: #facc1538; /* Yellow heading */
+}
+
+.form-control {
+  background-color: #111827;
+  color: #fff;
+  border: 1px solid #374151;
+}
+
+.login-btn {
+  background-color: #2563eb;
+  color: #fff;
+  border-radius: 30px;
+  transition: background-color 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: #1d4ed8;
+}

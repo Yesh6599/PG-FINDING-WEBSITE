@@ -1,0 +1,70 @@
+.pg-list-container {
+  padding: 30px;
+}
+
+/* Sidebar */
+.filter-sidebar {
+  background-color: #1e293b;
+  color: #f1f5f9;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.filter-sidebar select,
+.filter-sidebar input {
+  background-color: #334155;
+  color: #f1f5f9;
+  border: none;
+  border-radius: 6px;
+  padding: 8px;
+}
+
+.filter-sidebar label {
+  font-weight: 600;
+  color: #cbd5e1;
+}
+
+/* PG Cards */
+.pg-card {
+  background-color: #1e293b;
+  color: #f1f5f9;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  padding: 20px;
+}
+
+.pg-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Card Title */
+.pg-card h5 {
+  color: #38bdf8;
+  font-weight: 700;
+}
+
+/* Buttons */
+.pg-card button {
+  background-color: #38bdf8;
+  border: none;
+  color: #0f172a;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 10px;
+  transition: background 0.3s ease;
+}
+
+.pg-card button:hover {
+  background-color: #0ea5e9;
+  color: white;
+}
+/* Booking Modal */
+.booking-modal .modal-content {
+  background-color: #1e293b;
+  color: #f1f5f9;
+  border-radius: 12px;
+  padding: 20px;
+}

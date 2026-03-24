@@ -1,0 +1,18 @@
+.dashboard-container {
+  padding: 50px;
+  text-align: center;
+  color: #f10c0c;
+  background: conic-gradient(at top left, #0f172a, #334155);
+  min-height: 100vh;
+}
+
+.dashboard-title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.dashboard-actions button {
+  margin: 10px;
+  padding: 10px 20px;
+  border-radius: 25px;
+}

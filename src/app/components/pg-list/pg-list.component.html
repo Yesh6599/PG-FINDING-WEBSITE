@@ -1,0 +1,76 @@
+<div class="pg-list-container container-fluid mt-4">
+  <div class="row">
+    <!-- Sidebar Filters -->
+    <div class="col-md-3 filter-sidebar p-4">
+      <h5 class="fw-bold mb-4">Filter PGs</h5>
+
+      <!-- City Filter -->
+      <div class="mb-3">
+        <label class="form-label">City</label>
+        <select class="form-select" [(ngModel)]="selectedCity" (change)="applyFilters()">
+          <option value="">All Cities</option>
+          <option *ngFor="let city of cities" [value]="city">{{ city }}</option>
+        </select>
+      </div>
+      
+      <!-- Price Filter -->
+      <div class="mb-3">
+        <label class="form-label">Max Price</label>
+        <input type="number" class="form-control" [(ngModel)]="maxPrice" (input)="applyFilters()">
+      </div>
+
+      <!-- Type Filter -->
+      <div class="mb-3">
+        <label class="form-label">Type</label>
+        <select class="form-select" [(ngModel)]="selectedType" (change)="applyFilters()">
+          <option value="">All</option>
+          <option value="Boys">Boys</option>
+          <option value="Girls">Girls</option>
+        </select>
+      </div>
+
+      <!-- Search PG -->
+      <div class="mb-3">
+        <label class="form-label">Search PG</label>
+        <input type="text" class="form-control" placeholder="Search by name..." [(ngModel)]="searchQuery" (input)="applyFilters()">
+      </div>
+    </div>
+
+    <!-- PG List -->
+    <div class="col-md-9">
+      <div class="row g-4">
+        <div class="col-md-4" *ngFor="let pg of filteredPGs">
+          <div class="pg-card p-3 shadow-sm rounded">
+            <h5 class="fw-bold">{{ pg.name }}</h5>
+            <p class="text-muted">{{ pg.address }}</p>
+            <p><strong>City:</strong> {{ pg.city }}</p>
+            <p><strong>Price:</strong> ₹{{ pg.price }}</p>
+            <p><strong>Type:</strong> {{ pg.type }}</p>
+            <button class="btn btn-primary w-100" (click)="openBooking(pg)">Book Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Booking Modal -->
+<div class="modal fade" id="bookingModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Book PG</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>You are booking: <strong>{{ selectedPG?.name }}</strong></p>
+        <label>Room</label>
+        <input type="text" class="form-control mb-2" [(ngModel)]="bookingName">
+        <label>Contact</label>
+        <input type="text" class="form-control mb-2" [(ngModel)]="bookingContact">
+        <button class="btn btn-success w-100 mt-2" (click)="confirmBooking()">Confirm Booking</button>
+      </div>
+    </div>
+  </div>
+</div>
+
